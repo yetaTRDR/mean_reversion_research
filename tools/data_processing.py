@@ -4,12 +4,9 @@ import sys
 sys.path.append("..")
 
 
-# PATH = 
-
-
 def dataprep2(symbol:str, tf:str):
 
-    df = pd.read_csv(f"{PATH}/data/{symbol}/{symbol}-{tf}.csv")
+    df = pd.read_csv(f"./data/{symbol}/{symbol}-{tf}.csv")
     df.columns = ["date", "time", "open", "high", "low", "close", "volume"]
     df["datetime"] = pd.to_datetime(df["date"] + " " + df["time"])
     df = df[["datetime", "open", "high", "low", "close", "volume"]]

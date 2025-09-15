@@ -1,0 +1,39 @@
+{
+  "data": {
+    "default_symbol": "GBPNZD",
+    "default_timeframe": "H4",
+    "data_path": "data",
+    "cache_enabled": true,
+    "max_cache_size_mb": 500
+  },
+  "strategies": {
+    "mean_reversion": {
+      "short_window": 25,
+      "long_window": 150,
+      "z_threshold": 2.0,
+      "rolling_window": 100,
+      "use_roc_filter": true,
+      "roc_periods": 3,
+      "roc_threshold": 0.5
+    }
+  },
+  "backtesting": {
+    "initial_capital": 10000.0,
+    "commission": 0.001,
+    "slippage": 0.0001,
+    "risk_per_trade": 0.02
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file_enabled": false,
+    "file_path": "logs/trading.log"
+  },
+  "plotting": {
+    "default_figsize": [12, 8],
+    "style": "seaborn-v0_8",
+    "dpi": 100,
+    "save_plots": false,
+    "plots_dir": "plots"
+  }
+}
